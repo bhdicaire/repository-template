@@ -43,7 +43,7 @@ Clear ownership guidelines improve collaboration:
 * `.github/MAINTAINERS.md`: defines who reviews contributions, merges changes, and steers the project
 * `.github/CODEOWNERS.md`: assigns maintainers to specific areas of the codebase and protects critical files such as `.github/workflows` [:octocat:source](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
 
- `.github/SECURITY.md` provide _public_ instructions for reporting security issues. When someone opens an [issue](https://github.com/bhdicaire/repositoryTemplate/blob/main/docs/bestPractices.md#issues--prs), they’ll see a link to your security policy. [:octocat:source](https://docs.github.com/en/code-security/getting-started/quickstart-for-securing-your-repository)
+ `.github/SECURITY.md` provide _public_ instructions for reporting security issues. When someone opens an [issue](https://github.com/bhdicaire/repository-template/blob/main/docs/bestPractices.md#issues--prs), they’ll see a link to your security policy. [:octocat:source](https://docs.github.com/en/code-security/getting-started/quickstart-for-securing-your-repository)
 
 ### Private vulnerability reporting
 
@@ -103,10 +103,10 @@ A well-structured `README.md` makes your project easier to understand and naviga
 When linking to files:
 
 * A branch link always points to the latest version:
-<https://github.com/bhdicaire/repositoryTemplate/blob/main/.gitattributes>
+<https://github.com/bhdicaire/repository-template/blob/main/.gitattributes>
 * A permalink uses a commit hash, ensuring the content never changes:
-<https://github.com/bhdicaire/repositoryTemplate/blob/`><commit>`/.gitattributes [:octocat:source](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
-  * It replaces the branch name with the specific commit ID, such as <https://github.com/bhdicaire/repositoryTemplate/blob/608961066353ea6093b0afb6a3e8a504ddf828cf/.gitattributes>
+<https://github.com/bhdicaire/repository-template/blob/`><commit>`/.gitattributes [:octocat:source](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
+  * It replaces the branch name with the specific commit ID, such as <https://github.com/bhdicaire/repository-template/blob/608961066353ea6093b0afb6a3e8a504ddf828cf/.gitattributes>
 
 ![permanentLink screenshot](permanentLinks.png)
 

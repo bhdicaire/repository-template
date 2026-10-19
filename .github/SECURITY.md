@@ -15,7 +15,7 @@ Only the latest tagged release and active development branch `main` receive secu
 
 ### Preferred Method: Private Vulnerability Reporting
 
-Please submit reports directly via [GitHub Private Vulnerability Reporting](https://github.com/bhdicaire/repositoryTemplate/security/advisories/new):
+Please submit reports directly via [GitHub Private Vulnerability Reporting](https://github.com/bhdicaire/repository-template/security/advisories/new):
 
 1. Go to the repository's **Security** tab.
 2. In the left sidebar, click **Reporting**.

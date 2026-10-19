@@ -1,11 +1,11 @@
 # ![Logo](docs/header.png "Logo")
 
-![GitHub Stars](https://img.shields.io/github/stars/bhdicaire/repositoryTemplate?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
-![GitHub forks](https://img.shields.io/github/forks/bhdicaire/repositoryTemplate?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/bhdicaire/repositoryTemplate?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
-![GitHub licence](https://img.shields.io/github/license/bhdicaire/repositoryTemplate?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
+![GitHub Stars](https://img.shields.io/github/stars/bhdicaire/repository-template?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
+![GitHub forks](https://img.shields.io/github/forks/bhdicaire/repository-template?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/bhdicaire/repository-template?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
+![GitHub licence](https://img.shields.io/github/license/bhdicaire/repository-template?style=flat-square&logoColor=186ADE&labelColor=3E5462&color=C25100)
 
-This repository is a _template_ you can [use](https://github.com/bhdicaire/repositoryTemplate/generate) to start new projects with a consistent structure and [batteries included](docs/bestPractices.md).
+This repository is a _template_ you can [use](https://github.com/bhdicaire/repository-template/generate) to start new projects with a consistent structure and [batteries included](docs/bestPractices.md).
 
 ## :notebook_with_decorative_cover: Ingredients
 
@@ -55,13 +55,13 @@ Setup contributing guidelines to help collaborators make meaningful, useful cont
 
 ## :rocket: Deployment
 
-[Click](https://github.com/bhdicaire/repositoryTemplate/generate) to create a new repository with _this_ template
+[Click](https://github.com/bhdicaire/repository-template/generate) to create a new repository with _this_ template
 <details>
 <summary>Customize based based on best practices</summary>
 
 * [ ] Change the project description
   ![projectDescription screenshot](docs/projectDescription.png)
-* [ ] Update the [standard community files](https://github.com/bhdicaire/repositoryTemplate/blob/main/docs/bestPractices.md#standard-community-files)
+* [ ] Update the [standard community files](https://github.com/bhdicaire/repository-template/blob/main/docs/bestPractices.md#standard-community-files)
   * [ ] Review `.github/LICENSE.md`
   * [ ] Review `.github/CODE_OF_CONDUCT.md`
   * [ ] Review `.github/GOVERNANCE.md`
@@ -70,7 +70,7 @@ Setup contributing guidelines to help collaborators make meaningful, useful cont
   * [ ] Update `.github/CODEOWNERS`
   * [ ] Update `.github/SECURITY.md`
   * [ ] Configure the `private vulnerability reporting` in the [GitHub UI](../../settings/security_analysis)
-* [ ] Update the [Issues & PRs](https://github.com/bhdicaire/repositoryTemplate/blob/main/docs/bestPractices.md#issues--prs)
+* [ ] Update the [Issues & PRs](https://github.com/bhdicaire/repository-template/blob/main/docs/bestPractices.md#issues--prs)
   * [ ] Review `.github/SUPPORT.md`
   * [ ] Review `.github/ISSUE_TEMPLATE/config.yml`
   * [ ] Review `.github/ISSUE_TEMPLATE/bug.yml`
@@ -80,7 +80,7 @@ Setup contributing guidelines to help collaborators make meaningful, useful cont
   * [ ] Review `.github/SECURITY.md`
   * [ ] Review `.github/labels.yml`
   * [ ] Review `.github/PULL_REQUEST_TEMPLATE.md`
-* [ ] Update [Opinionated configurations](https://github.com/bhdicaire/repositoryTemplate/blob/main/docs/bestPractices.md#opinionated-configurations)
+* [ ] Update [Opinionated configurations](https://github.com/bhdicaire/repository-template/blob/main/docs/bestPractices.md#opinionated-configurations)
   * [ ] Review `.editorconfig`
   * [ ] Review `.markdownlint.yml`
   * [ ] Review `package.json`
@@ -88,7 +88,7 @@ Setup contributing guidelines to help collaborators make meaningful, useful cont
   * [ ] Review `cspell.json` and add project words
   * [ ] Review `.gitignore`
   * [ ] Review `.gitattributes`
-* [ ] Update [Documentation](https://github.com/bhdicaire/repositoryTemplate/blob/main/docs/bestPractices.md#documentation-readmemd)
+* [ ] Update [Documentation](https://github.com/bhdicaire/repository-template/blob/main/docs/bestPractices.md#documentation-readmemd)
   * [ ] Update `README.md`
     * [ ] Design  `docs/header.png`  
     * [ ] Select [badges](docs/badges.md)
@@ -96,7 +96,7 @@ Setup contributing guidelines to help collaborators make meaningful, useful cont
     * [ ] Update the project tree, I'm using `tree -a --filesfirst -I .git`
   * [ ] Design and upload `docs/socialMedia.png`
   * [ ] Review `docs/bestPractices.md`
-* [ ] Review [GitHub Accounts and Organizations settings](https://github.com/bhdicaire/repositoryTemplate/blob/main/docs/bestPractices.md#github-accounts-and-organizations)
+* [ ] Review [GitHub Accounts and Organizations settings](https://github.com/bhdicaire/repository-template/blob/main/docs/bestPractices.md#github-accounts-and-organizations)
  * [ ] Strong and unique passwords
  * [ ] Enforce two-factor authentication
  * [ ] Use SSH Keys for authentication and commit signing
